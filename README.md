@@ -1,60 +1,127 @@
-# Dataset Summary Report using Pandas
+# Dataset Summary Report — Pandas
 
-This project demonstrates basic dataset exploration and summary analysis using Python and Pandas.
-
-## Objective
-
-To load a CSV dataset into a Pandas DataFrame and understand its basic structure, characteristics, data types, descriptive statistics, and missing values.
-
-## Tools Used
-
-- Python
-- Pandas
-- Google Colab
-- Jupyter Notebook
-
-## Dataset
-
-The project uses a student dataset stored in CSV format.
-
-The dataset contains **25 rows and 7 columns** with the following features:
-
-- Student_ID
-- Name
-- Age
-- Course
-- Marks
-- Attendance_Percentage
-- City
-
-## Analysis Performed
-
-The notebook demonstrates:
-
-- Loading a CSV file using Pandas
-- Viewing the first few rows using `head()`
-- Viewing the last few rows using `tail()`
-- Displaying random samples using `sample()`
-- Checking the dataset shape using `shape`
-- Viewing column names using `columns`
-- Checking the DataFrame index using `index`
-- Examining data types using `dtypes`
-- Inspecting dataset information using `info()`
-- Generating descriptive statistics using `describe()`
-- Checking for missing values using `isnull()`
-- Summarizing missing-value percentages
-- Recording basic observations about the dataset
-
-## Missing Values
-
-The dataset contains **3 missing values**. The notebook identifies the columns containing missing data and calculates the corresponding missing-value percentages.
+This project contains a Google Colab/Jupyter Notebook that performs a basic summary and structural exploration of a student dataset using **Python and Pandas**.
 
 ## Files
 
-- `Dataset_Summary_Report_Student_Dataset.ipynb` — Main Google Colab notebook
-- `Day7_Student_Dataset.csv` — Dataset used for analysis
-- `README.md` — Project documentation
+- `Dataset_Summary_Report.ipynb` — Complete analysis notebook.
+- `Day7_Student_Dataset.csv` — CSV dataset used by the notebook.
 
-## Conclusion
+## What the Notebook Covers
 
-This project demonstrates the basic Pandas techniques required for understanding and exploring a dataset before performing further data cleaning, visualization, or analysis.
+The notebook demonstrates:
+
+- Loading a CSV file into a Pandas DataFrame
+- Viewing the first few rows with `head()`
+- Viewing the last few rows with `tail()`
+- Viewing random records with `sample()`
+- Checking dataset shape using `shape`
+- Inspecting column names using `columns`
+- Inspecting the DataFrame index using `index`
+- Checking column data types using `dtypes`
+- Inspecting overall structure with `info()`
+- Generating descriptive statistics with `describe()`
+- Checking missing values with `isnull().sum()`
+- Recording basic observations about the dataset
+
+## Dataset Summary
+
+The supplied dataset contains:
+
+- **25 rows**
+- **7 columns**
+- Features: `Student_ID`, `Name`, `Age`, `Course`, `Marks`, `Attendance_Percentage`, `City`
+
+### Data Types
+
+| Column | Data Type |
+|---|---|
+| Student_ID | int64 |
+| Name | object |
+| Age | int64 |
+| Course | object |
+| Marks | float64 |
+| Attendance_Percentage | float64 |
+| City | object |
+
+### Missing Values
+
+The dataset contains:
+
+- `Marks`: 1 missing value
+- `Attendance_Percentage`: 1 missing value
+- `City`: 1 missing value
+
+All other columns have no missing values.
+
+## How to Run in Google Colab
+
+### Option 1 — Upload the Repository Files
+
+1. Download or clone this repository.
+2. Open [Google Colab](https://colab.research.google.com/).
+3. Open `Dataset_Summary_Report.ipynb`.
+4. Make sure `Day7_Student_Dataset.csv` is available in the same Colab working directory.
+5. Run the notebook cells from top to bottom.
+
+The notebook expects the dataset at:
+
+```text
+Day7_Student_Dataset.csv
+```
+
+### Option 2 — Open the Notebook from GitHub
+
+1. Open Google Colab.
+2. Select **File → Open notebook**.
+3. Choose the **GitHub** tab.
+4. Enter the GitHub repository URL.
+5. Open `Dataset_Summary_Report.ipynb`.
+6. Upload `Day7_Student_Dataset.csv` to the Colab session if it is not already available.
+7. Run all cells.
+
+## How to Run Locally
+
+Make sure Python and Pandas are installed.
+
+```bash
+pip install pandas numpy jupyter
+```
+
+Then open the notebook:
+
+```bash
+jupyter notebook Dataset_Summary_Report.ipynb
+```
+
+Keep the CSV file in the same folder as the notebook.
+
+## Expected Output
+
+After running the notebook, you will see:
+
+- First and last records
+- Random sample records
+- Dataset dimensions
+- Column names and index information
+- Data types and non-null counts
+- Descriptive statistics
+- Missing-value counts
+- A concise summary of the dataset
+
+## Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Google Colab / Jupyter Notebook
+
+## Project Structure
+
+```text
+Dataset-Summary-Report/
+│
+├── Dataset_Summary_Report.ipynb
+├── Day7_Student_Dataset.csv
+└── README.md
+```
