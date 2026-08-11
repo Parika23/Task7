@@ -119,7 +119,7 @@ After running the notebook, you will see:
 ## Project Structure
 
 ```text
-Dataset-Summary-Report/
+Task7/
 │
 ├── Dataset_Summary_Report.ipynb
 ├── Day7_Student_Dataset.csv
