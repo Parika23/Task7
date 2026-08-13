@@ -106,7 +106,7 @@ After running the notebook, you will see:
 - Column names and index information
 - Data types and non-null counts
 - Descriptive statistics
-- Missing-value counts
+- Missing value counts
 - A concise summary of the dataset
 
 ## Technologies Used
