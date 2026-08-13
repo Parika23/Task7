@@ -104,7 +104,7 @@ After running the notebook, you will see:
 - Random sample records
 - Dataset dimensions
 - Column names and index information
-- Data types and non-null counts
+- Data types and non null counts
 - Descriptive statistics
 - Missing value counts
 - A concise summary of the dataset
